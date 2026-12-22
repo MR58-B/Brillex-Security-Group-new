@@ -1,0 +1,40 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Home | Brillex Security Group Kenya"
+    },
+    {
+      "path": "about-us.html",
+      "title": "About Brillex Security Group | Nairobi, Kenya"
+    },
+    {
+      "path": "services.html",
+      "title": "Security Services in Kenya | Brillex Security Group"
+    },
+    {
+      "path": "products.html",
+      "title": "Security Products & Equipment in Kenya | Brillex"
+    },
+    {
+      "path": "why-choose-us.html",
+      "title": "Why Choose Brillex Security | Trusted Protection in Kenya"
+    },
+    {
+      "path": "clients.html",
+      "title": "Brillex Security Clients & Partners in Kenya"
+    },
+    {
+      "path": "experts.html",
+      "title": "Security Experts & Leadership | Brillex Security Group"
+    },
+    {
+      "path": "training-academy.html",
+      "title": "Security Training Academy in Kenya | Brillex"
+    },
+    {
+      "path": "contact.html",
+      "title": "Contact Brillex Security Group | Nairobi, Kenya"
+    }
+  ]
+}
